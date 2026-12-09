@@ -1,7 +1,7 @@
 (defsystem "http-encoding-zstd"
   :version "0.1.2"
   :description "zstd Content-Encoding adapter over compression-protocol"
-  :author "egao1980"
+  :author "Nikolai Matiushev"
   :license "MIT"
   :depends-on ("http-protocol" (:version "compression-protocol" "0.6.0")
                (:version "cl-stack-zstd" "1.5.7.5"))
